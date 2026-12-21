@@ -127,7 +127,7 @@ instant-apps-header::after{
 /* ================= Tabs ================= */
 #tabbedLayout .esri-portfolio-tabbed__tab-list .esri-portfolio-tabbed-item{
   background: rgba(160,206,224,.10);
-  color: var(--text-on-dark);
+  color: var(--calcite-color-text-1);
   transition: background .2s ease, color .2s ease, box-shadow .2s ease;
   border-radius: 6px;
 }

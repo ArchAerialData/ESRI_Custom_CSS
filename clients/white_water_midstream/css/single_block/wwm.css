@@ -148,7 +148,7 @@ body.calcite-mode-dark #tabbedLayout .esri-portfolio-tabbed__tab-list{
 body.calcite-mode-dark #tabbedLayout .esri-portfolio-tabbed__tab-list
   .esri-portfolio-tabbed-item:not(.esri-portfolio-tabbed-item--selected){
   background:
-    linear-gradient(180deg, rgba(var(--wwm-white-rgb), .52), rgba(var(--wwm-water-soft-rgb), .52)) !important;
+    linear-gradient(180deg, rgba(var(--wwm-white-rgb), .52), rgba(var(--wwm-water-soft-rgb), .68)) !important;
   color: var(--text-on-light) !important;
   box-shadow:
     inset 0 0 0 1px rgba(var(--wwm-white-rgb), .42),
@@ -164,7 +164,7 @@ body.calcite-mode-dark #tabbedLayout .esri-portfolio-tabbed__tab-list
 body.calcite-mode-dark #tabbedLayout .esri-portfolio-tabbed__tab-list
   .esri-portfolio-tabbed-item:not(.esri-portfolio-tabbed-item--selected):hover{
   background:
-    linear-gradient(180deg, rgba(var(--wwm-white-rgb), .62), rgba(var(--wwm-water-soft-rgb), .58)) !important;
+    linear-gradient(180deg, rgba(var(--wwm-white-rgb), .62), rgba(var(--wwm-water-soft-rgb), .75)) !important;
   box-shadow:
     inset 0 0 0 1px rgba(var(--wwm-white-rgb), .62),
     0 1px 6px rgba(var(--wwm-navy-rgb), .16) !important;

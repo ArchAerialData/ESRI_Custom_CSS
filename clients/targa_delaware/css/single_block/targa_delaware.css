@@ -131,7 +131,7 @@ body.calcite-mode-dark #tabbedLayout .esri-portfolio-tabbed__tab-list{
 
 #tabbedLayout .esri-portfolio-tabbed__tab-list .esri-portfolio-tabbed-item{
   background: rgba(253,252,252,.07);
-  color: var(--text-on-dark);
+  color: var(--calcite-color-text-1);
   transition: background .2s ease, color .2s ease, box-shadow .2s ease;
   border-radius: 6px;
 }
